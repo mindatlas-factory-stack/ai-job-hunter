@@ -1,0 +1,205 @@
+{
+  "started_at": "2026-12-05T17:46:23+00:00",
+  "finished_at": "2026-12-05T17:52:47+00:00",
+  "duration_s": 384.0,
+  "status": "ok",
+  "scraped": 2362,
+  "too_old": 717,
+  "duplicates": 1488,
+  "prefilter_dropped": 86,
+  "prefilter_disqualified": 28,
+  "over_cap": 0,
+  "evaluated": 43,
+  "evaluation_failures": 0,
+  "matched": 1,
+  "alerts_sent": 1,
+  "alerts_failed": 0,
+  "alerts_skipped": 0,
+  "gemini_calls": 6,
+  "gemini_tokens": 49354,
+  "sources": [
+    {
+      "name": "talent",
+      "ok": true,
+      "count": 832,
+      "seconds": 49.2,
+      "error": "",
+      "sample": {
+        "title": "IP Telephony Engineer - Cisco UC, VoIP & Network Expert",
+        "company": "Intertec Softwares",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "rss",
+      "ok": true,
+      "count": 558,
+      "seconds": 4.9,
+      "error": "",
+      "sample": {
+        "title": "Keeper Security: IT Support Specialist, Tier 2",
+        "company": "Keeper Security",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "linkedin",
+      "ok": true,
+      "count": 482,
+      "seconds": 316.3,
+      "error": "",
+      "sample": {
+        "title": "Senior Technical Support Specialist",
+        "company": "2P Perfect Presentation",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "search_proxy",
+      "ok": true,
+      "count": 227,
+      "seconds": 24.7,
+      "error": "",
+      "sample": {
+        "title": "voip-asterisk-server-and-toolbox Jobs in Saudi Arabia",
+        "company": "",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "telegram",
+      "ok": true,
+      "count": 192,
+      "seconds": 18.3,
+      "error": "",
+      "sample": {
+        "title": "MS IT Operations Support Engineer Graduate — GEN E Graduate Program",
+        "company": "",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "job_apis",
+      "ok": true,
+      "count": 70,
+      "seconds": 2.7,
+      "error": "",
+      "sample": {
+        "title": "IT Operations Analyst",
+        "company": "UpGuard",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "telegram_user",
+      "ok": true,
+      "count": 1,
+      "seconds": 5.4,
+      "error": "",
+      "sample": {
+        "title": "We’re Hiring | Senior OpenShift Administrator",
+        "company": "",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "facebook",
+      "ok": true,
+      "count": 0,
+      "seconds": 9.3,
+      "error": "",
+      "sample": {}
+    },
+    {
+      "name": "tanqeeb",
+      "ok": true,
+      "count": 0,
+      "seconds": 17.4,
+      "error": "",
+      "sample": {}
+    }
+  ],
+  "top_matches": [
+    {
+      "score": 82,
+      "role": "IT Application Support (Python)",
+      "company": "CFI Financial Group",
+      "location": "Dubai, United Arab Emirates",
+      "source": "talent:ae",
+      "link": "https://ae.talent.com/view?id=649001351334330611"
+    },
+    {
+      "score": 72,
+      "role": "IT Support Engineer",
+      "company": "Bravo Information Networks LLC",
+      "location": "Dubai, United Arab Emirates",
+      "source": "talent:ae",
+      "link": "https://ae.talent.com/view?id=649001350077677811"
+    },
+    {
+      "score": 55,
+      "role": "IT Operations Analyst",
+      "company": "UpGuard",
+      "location": "Australia",
+      "source": "api:jobicy",
+      "link": "https://jobicy.com/jobs/167526-it-operations-analyst-2"
+    },
+    {
+      "score": 45,
+      "role": "AI DevOps Engineer",
+      "company": "Lingaro",
+      "location": "Poland",
+      "source": "api:jobicy",
+      "link": "https://jobicy.com/jobs/167553-ai-devops-engineer"
+    },
+    {
+      "score": 45,
+      "role": "Full Stack AI Engineer",
+      "company": "Enumerate",
+      "location": "LATAM",
+      "source": "api:jobicy",
+      "link": "https://jobicy.com/jobs/167549-full-stack-ai-engineer-2"
+    },
+    {
+      "score": 40,
+      "role": "Senior Odoo Developer",
+      "company": "Emirates Consulting Group",
+      "location": "Dubai, Dubai Emirate, United Arab Emirates",
+      "source": "talent:ae",
+      "link": "https://ae.talent.com/view?id=649001351633043699"
+    },
+    {
+      "score": 40,
+      "role": "Data Engineer [Immediate Joining Needed]",
+      "company": "Solvative",
+      "location": "Remote (India)",
+      "source": "rss:WeWorkRemotely-DevOps",
+      "link": "https://weworkremotely.com/remote-jobs/solvative-data-engineer-immediate-joining-needed"
+    },
+    {
+      "score": 35,
+      "role": "B2B Business Development Executive (Cloud, Telephony & Managed IT Services)",
+      "company": "IP Technics LLC",
+      "location": "Dubai, United Arab Emirates",
+      "source": "talent:ae",
+      "link": "https://ae.talent.com/view?id=648997369520983117"
+    },
+    {
+      "score": 35,
+      "role": "Customer Solutions Architect",
+      "company": "KlearNow.AI",
+      "location": "USA",
+      "source": "api:jobicy",
+      "link": "https://jobicy.com/jobs/167508-customer-solutions-architect"
+    },
+    {
+      "score": 35,
+      "role": "Senior FullStack Engineer (VictoriaMetrics Cloud, Remote)",
+      "company": "Victoria Metrics Inc",
+      "location": "Poland",
+      "source": "api:himalayas",
+      "link": "https://himalayas.app/companies/victoria-metrics-inc/jobs/senior-fullstack-engineer-victoriametrics-cloud-remote"
+    }
+  ],
+  "errors": []
+}
