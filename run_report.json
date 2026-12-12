@@ -1,0 +1,211 @@
+{
+  "started_at": "2026-12-12T04:25:38+00:00",
+  "finished_at": "2026-12-12T04:33:27+00:00",
+  "duration_s": 468.8,
+  "status": "degraded",
+  "scraped": 3878,
+  "too_old": 767,
+  "duplicates": 2466,
+  "prefilter_dropped": 242,
+  "prefilter_disqualified": 31,
+  "over_cap": 252,
+  "evaluated": 120,
+  "evaluation_failures": 120,
+  "matched": 0,
+  "alerts_sent": 0,
+  "alerts_failed": 0,
+  "alerts_skipped": 0,
+  "gemini_calls": 45,
+  "gemini_tokens": 0,
+  "sources": [
+    {
+      "name": "tanqeeb",
+      "ok": true,
+      "count": 1436,
+      "seconds": 92.3,
+      "error": "",
+      "sample": {
+        "title": "Sprinklr Contact Center Platform Support Specialist",
+        "company": "MACH CONSULTANTS Qatar - Doha",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "talent",
+      "ok": true,
+      "count": 829,
+      "seconds": 53.1,
+      "error": "",
+      "sample": {
+        "title": "Call Center Team Lead",
+        "company": "Jadeer",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "rss",
+      "ok": true,
+      "count": 614,
+      "seconds": 2.8,
+      "error": "",
+      "sample": {
+        "title": "Intermedia: DevOps Engineer - AWS",
+        "company": "Intermedia",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "linkedin",
+      "ok": true,
+      "count": 507,
+      "seconds": 308.0,
+      "error": "",
+      "sample": {
+        "title": "Contact Center Technical Engineer",
+        "company": "2P Perfect Presentation",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "search_proxy",
+      "ok": true,
+      "count": 226,
+      "seconds": 26.4,
+      "error": "",
+      "sample": {
+        "title": "voip-asterisk-server-and-toolbox Jobs in Saudi Arabia",
+        "company": "",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "telegram",
+      "ok": true,
+      "count": 194,
+      "seconds": 19.2,
+      "error": "",
+      "sample": {
+        "title": "VoIP Network Engineer",
+        "company": "",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "job_apis",
+      "ok": true,
+      "count": 70,
+      "seconds": 2.4,
+      "error": "",
+      "sample": {
+        "title": "Technical Support Engineer",
+        "company": "NETGEAR",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "telegram_user",
+      "ok": true,
+      "count": 2,
+      "seconds": 6.6,
+      "error": "",
+      "sample": {
+        "title": "IT Valley Is Hiring | Junior Network Implementation Engineer (Site Engineer)",
+        "company": "",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "facebook",
+      "ok": true,
+      "count": 0,
+      "seconds": 10.0,
+      "error": "",
+      "sample": {}
+    }
+  ],
+  "top_matches": [
+    {
+      "score": 0,
+      "role": "Sprinklr Contact Center Platform Support Specialist",
+      "company": "MACH CONSULTANTS Qatar - Doha",
+      "location": "On-site - Qatar - Doha",
+      "source": "tanqeeb:qatar",
+      "link": "https://qatar.tanqeeb.com/jobs-in-middle-east/all/jobs/021507064.html"
+    },
+    {
+      "score": 0,
+      "role": "VoIP Network Engineer",
+      "company": "Unknown",
+      "location": "Unknown",
+      "source": "telegram:telecomcareers",
+      "link": "https://linkedin.com/jobs/view/4498749137"
+    },
+    {
+      "score": 0,
+      "role": "Senior Cisco Collaboration Engineer- VOIP",
+      "company": "QuadraTech for Information Technology S.A.E. Egypt - Cairo",
+      "location": "On-site - Egypt - Cairo",
+      "source": "tanqeeb:egypt",
+      "link": "https://egypt.tanqeeb.com/jobs-in-middle-east/all/jobs/021531793.html"
+    },
+    {
+      "score": 0,
+      "role": "Service Quality Officer (Contact Center) - Bahrain",
+      "company": "Air Arabia Bahrain - Manama",
+      "location": "On-site - Bahrain - Manama",
+      "source": "tanqeeb:bahrain",
+      "link": "https://bahrain.tanqeeb.com/jobs-in-middle-east/all/jobs/021528219.html"
+    },
+    {
+      "score": 0,
+      "role": "Giza Telecom Call Center 2027 Ss",
+      "company": "اتصالات مصر Egypt - Giza",
+      "location": "On-site - Egypt - Giza",
+      "source": "tanqeeb:egypt",
+      "link": "https://egypt.tanqeeb.com/jobs-in-egypt/all/jobs/021516983.html"
+    },
+    {
+      "score": 0,
+      "role": "IT Specialist - Technical Support Officer",
+      "company": "شركة الرضا Egypt - Gharbia",
+      "location": "On-site - Egypt - Gharbia",
+      "source": "tanqeeb:egypt",
+      "link": "https://egypt.tanqeeb.com/jobs-in-egypt/all/jobs/021506733.html"
+    },
+    {
+      "score": 0,
+      "role": "Technical Support Specialist - IT Help Desk",
+      "company": "شركة تعمل في مجال الملابس الجاهزة (المستقبل) Egypt - Giza",
+      "location": "On-site - Egypt - Giza",
+      "source": "tanqeeb:egypt",
+      "link": "https://egypt.tanqeeb.com/jobs-in-egypt/all/jobs/021504814.html"
+    },
+    {
+      "score": 0,
+      "role": "Call Center Specialist Riyadh",
+      "company": "Blacksand Saudi - Riyadh",
+      "location": "On-site - Saudi - Riyadh - Saudi Arabia",
+      "source": "tanqeeb:saudi",
+      "link": "https://saudi.tanqeeb.com/jobs-in-middle-east/all/jobs/021512514.html"
+    },
+    {
+      "score": 0,
+      "role": "Director, Specialist Sales - SIP - IC",
+      "company": "Mastercard",
+      "location": "Dubai",
+      "source": "talent:ae",
+      "link": "https://ae.talent.com/view?id=649683751139284667"
+    },
+    {
+      "score": 0,
+      "role": "Quality Specialist ( call center GSM / Telecom background)",
+      "company": "Xceed Egypt - Cairo",
+      "location": "On-site - Egypt - Cairo",
+      "source": "tanqeeb:egypt",
+      "link": "https://egypt.tanqeeb.com/jobs-in-middle-east/all/jobs/021526063.html"
+    }
+  ],
+  "errors": [
+    "Gemini failed on every batch: every model in the chain failed -> gemini-3.5-flash: HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \""
+  ]
+}
