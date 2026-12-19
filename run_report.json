@@ -1,0 +1,207 @@
+{
+  "started_at": "2026-12-19T12:57:34+00:00",
+  "finished_at": "2026-12-19T13:05:23+00:00",
+  "duration_s": 468.5,
+  "status": "degraded",
+  "scraped": 2398,
+  "too_old": 783,
+  "duplicates": 1252,
+  "prefilter_dropped": 68,
+  "prefilter_disqualified": 12,
+  "over_cap": 163,
+  "evaluated": 120,
+  "evaluation_failures": 120,
+  "matched": 0,
+  "alerts_sent": 0,
+  "alerts_failed": 0,
+  "alerts_skipped": 0,
+  "gemini_calls": 45,
+  "gemini_tokens": 0,
+  "sources": [
+    {
+      "name": "talent",
+      "ok": true,
+      "count": 834,
+      "seconds": 39.3,
+      "error": "",
+      "sample": {
+        "title": "Senior Contact Center IVR Solutions Architect",
+        "company": "VaporVM",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "rss",
+      "ok": true,
+      "count": 541,
+      "seconds": 2.6,
+      "error": "",
+      "sample": {
+        "title": "Intermedia: DevOps Engineer - AWS",
+        "company": "Intermedia",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "linkedin",
+      "ok": true,
+      "count": 511,
+      "seconds": 309.6,
+      "error": "",
+      "sample": {
+        "title": "Senior Cisco Collaboration Engineer - VOIP",
+        "company": "QuadraTech for Information Technology S.A.E.",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "search_proxy",
+      "ok": true,
+      "count": 253,
+      "seconds": 24.1,
+      "error": "",
+      "sample": {
+        "title": "VoIP Technical Support job at Commercial for Unified Communications in New Cairo, Cairo",
+        "company": "",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "telegram",
+      "ok": true,
+      "count": 188,
+      "seconds": 20.0,
+      "error": "",
+      "sample": {
+        "title": "Telecommunications Engineering Graduate",
+        "company": "",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "job_apis",
+      "ok": true,
+      "count": 70,
+      "seconds": 1.9,
+      "error": "",
+      "sample": {
+        "title": "Service Desk Engineer",
+        "company": "RFA",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "telegram_user",
+      "ok": true,
+      "count": 1,
+      "seconds": 6.1,
+      "error": "",
+      "sample": {
+        "title": "Responsibilities",
+        "company": "",
+        "relevant": "no"
+      }
+    },
+    {
+      "name": "facebook",
+      "ok": true,
+      "count": 0,
+      "seconds": 8.6,
+      "error": "",
+      "sample": {}
+    },
+    {
+      "name": "tanqeeb",
+      "ok": true,
+      "count": 0,
+      "seconds": 16.6,
+      "error": "",
+      "sample": {}
+    }
+  ],
+  "top_matches": [
+    {
+      "score": 0,
+      "role": "Senior Cisco Collaboration Engineer - VOIP",
+      "company": "QuadraTech for Information Technology S.A.E.",
+      "location": "New Cairo, Cairo, Egypt",
+      "source": "linkedin",
+      "link": "https://eg.linkedin.com/jobs/view/senior-cisco-collaboration-engineer-voip-at-quadratech-for-information-technology-s-a-e-4502634976"
+    },
+    {
+      "score": 0,
+      "role": "Senior Manager, Contact Center and Channel Operation",
+      "company": "Network International",
+      "location": "United Arab Emirates",
+      "source": "linkedin",
+      "link": "https://ae.linkedin.com/jobs/view/senior-manager-contact-center-and-channel-operation-at-network-international-4502656440"
+    },
+    {
+      "score": 0,
+      "role": "InfoCision Management Corporation: Work at Home Call Center Representative (Alabama Only)",
+      "company": "InfoCision Management Corporation",
+      "location": "Unknown",
+      "source": "rss:WeWorkRemotely-Support",
+      "link": "https://weworkremotely.com/remote-jobs/infocision-management-corporation-work-at-home-call-center-representative-alabama-only"
+    },
+    {
+      "score": 0,
+      "role": "IT Support Engineer - Chinese speaker",
+      "company": "Trade W",
+      "location": "Dubai, United Arab Emirates",
+      "source": "linkedin",
+      "link": "https://ae.linkedin.com/jobs/view/it-support-engineer-chinese-speaker-at-trade-w-4500379582"
+    },
+    {
+      "score": 0,
+      "role": "IT Support Specialist",
+      "company": "The Greater Change",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "source": "linkedin",
+      "link": "https://ae.linkedin.com/jobs/view/it-support-specialist-at-the-greater-change-4502600589"
+    },
+    {
+      "score": 0,
+      "role": "Technical Support Specialist",
+      "company": "Emdad By Elm",
+      "location": "Riyadh, Saudi Arabia",
+      "source": "linkedin",
+      "link": "https://sa.linkedin.com/jobs/view/technical-support-specialist-at-emdad-by-elm-4502366167"
+    },
+    {
+      "score": 0,
+      "role": "Operation Engineer, OIT RTC | Vodafone (VOIS)",
+      "company": "Unknown",
+      "location": "Unknown",
+      "source": "telegram:telecomcareers",
+      "link": "https://opportunities.vodafone.com/job/Cairo-Operation-Engineer%2C-OIT-RTC-%28VOIS%29/1466104433"
+    },
+    {
+      "score": 0,
+      "role": "IT Support Engineer / Agent (Helpdesk Engineer) | Jobs in Ras Al Khaimah, UAE by Global Corporation | Apply Now",
+      "company": "Unknown",
+      "location": "Unknown",
+      "source": "search:gulftalent.com",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNFN3WUxPNkh6VjdrMC0yaVZPU0tQcG9uMVJXQWF4RDExWV9Wako3bnhUcGRaMU5WX3M5aGx2MlpKbDlOenpvTzNReThMZmdGMkRsVWxqS3B1VHV1RWNybWpoZVlmUE1oV09la2I2eXlSLVlydG5XaDMxLWNLQm1sZ3ZMN3FTSjhPRlQ2UFZ6dw?oc=5"
+    },
+    {
+      "score": 0,
+      "role": "Call Center & Customer Service Leader",
+      "company": "Just Bakery",
+      "location": "El Mansoura, Ad Daqahliyah, Egypt",
+      "source": "linkedin",
+      "link": "https://eg.linkedin.com/jobs/view/call-center-customer-service-leader-at-just-bakery-4500313451"
+    },
+    {
+      "score": 0,
+      "role": "Team Lead - End User Support & Technology Service Desk",
+      "company": "Novelus",
+      "location": "Riyadh, Saudi Arabia",
+      "source": "linkedin",
+      "link": "https://sa.linkedin.com/jobs/view/team-lead-end-user-support-technology-service-desk-at-novelus-4503062660"
+    }
+  ],
+  "errors": [
+    "Gemini failed on every batch: every model in the chain failed -> gemini-3.5-flash: HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \""
+  ]
+}
