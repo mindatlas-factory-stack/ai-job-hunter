@@ -1,0 +1,203 @@
+{
+  "started_at": "2026-12-26T14:42:32+00:00",
+  "finished_at": "2026-12-26T14:50:01+00:00",
+  "duration_s": 449.0,
+  "status": "degraded",
+  "scraped": 2110,
+  "too_old": 761,
+  "duplicates": 944,
+  "prefilter_dropped": 87,
+  "prefilter_disqualified": 11,
+  "over_cap": 187,
+  "evaluated": 120,
+  "evaluation_failures": 120,
+  "matched": 0,
+  "alerts_sent": 0,
+  "alerts_failed": 0,
+  "alerts_skipped": 0,
+  "gemini_calls": 45,
+  "gemini_tokens": 0,
+  "sources": [
+    {
+      "name": "talent",
+      "ok": true,
+      "count": 707,
+      "seconds": 52.9,
+      "error": "",
+      "sample": {
+        "title": "Call Center Team Lead",
+        "company": "Jadeer",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "rss",
+      "ok": true,
+      "count": 492,
+      "seconds": 3.8,
+      "error": "",
+      "sample": {
+        "title": "Intermedia: DevOps Engineer - AWS",
+        "company": "Intermedia",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "linkedin",
+      "ok": true,
+      "count": 418,
+      "seconds": 286.6,
+      "error": "",
+      "sample": {
+        "title": "Deskside Support Specialist",
+        "company": "Emirates NBD",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "search_proxy",
+      "ok": true,
+      "count": 233,
+      "seconds": 23.7,
+      "error": "",
+      "sample": {
+        "title": "VoIP Technical Support job at Commercial for Unified Communications in New Cairo, Cairo",
+        "company": "",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "telegram",
+      "ok": true,
+      "count": 190,
+      "seconds": 18.7,
+      "error": "",
+      "sample": {
+        "title": "Telecommunications Engineering Graduate",
+        "company": "",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "job_apis",
+      "ok": true,
+      "count": 70,
+      "seconds": 2.4,
+      "error": "",
+      "sample": {
+        "title": "Senior Technical Support Engineer",
+        "company": "Zscaler",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "telegram_user",
+      "ok": true,
+      "count": 0,
+      "seconds": 6.6,
+      "error": "",
+      "sample": {}
+    },
+    {
+      "name": "facebook",
+      "ok": true,
+      "count": 0,
+      "seconds": 9.1,
+      "error": "",
+      "sample": {}
+    },
+    {
+      "name": "tanqeeb",
+      "ok": true,
+      "count": 0,
+      "seconds": 17.2,
+      "error": "",
+      "sample": {}
+    }
+  ],
+  "top_matches": [
+    {
+      "score": 0,
+      "role": "Deskside Support Specialist",
+      "company": "Emirates NBD",
+      "location": "Al Qurm, Abu Dhabi Emirate, United Arab Emirates",
+      "source": "linkedin",
+      "link": "https://ae.linkedin.com/jobs/view/deskside-support-specialist-at-emirates-nbd-4505234920"
+    },
+    {
+      "score": 0,
+      "role": "Application Contact Center Senior Engineer",
+      "company": "onebank",
+      "location": "Cairo, Egypt",
+      "source": "linkedin",
+      "link": "https://eg.linkedin.com/jobs/view/application-contact-center-senior-engineer-at-onebank-4505163861"
+    },
+    {
+      "score": 0,
+      "role": "InfoCision Management Corporation: Work at Home Call Center Representative (Alabama Only)",
+      "company": "InfoCision Management Corporation",
+      "location": "Unknown",
+      "source": "rss:WeWorkRemotely-Support",
+      "link": "https://weworkremotely.com/remote-jobs/infocision-management-corporation-work-at-home-call-center-representative-alabama-only"
+    },
+    {
+      "score": 0,
+      "role": "Manager, Unified Call Center Division",
+      "company": "NCGR - National Center for Government Resources Sys.",
+      "location": "Riyadh, Riyadh, Saudi Arabia",
+      "source": "linkedin",
+      "link": "https://sa.linkedin.com/jobs/view/manager-unified-call-center-division-at-ncgr-national-center-for-government-resources-sys-4502816854"
+    },
+    {
+      "score": 0,
+      "role": "IT Support Specialist / IT Support Engineer / Senior IT Support Specialist / IT Support Manager",
+      "company": "FunUp",
+      "location": "Saudi Arabia",
+      "source": "linkedin",
+      "link": "https://sa.linkedin.com/jobs/view/it-support-specialist-it-support-engineer-senior-it-support-specialist-it-support-manager-at-funup-4505293262"
+    },
+    {
+      "score": 0,
+      "role": "IT Support Enginr / System Administrator / Helpdesk Enginr",
+      "company": "Flexi.",
+      "location": "Masqaţ, Oman",
+      "source": "linkedin",
+      "link": "https://om.linkedin.com/jobs/view/it-support-enginr-system-administrator-helpdesk-enginr-at-flexi-4504281875"
+    },
+    {
+      "score": 0,
+      "role": "Fortuity: Bilingual Customer Service Representative – English/Spanish (Remote)",
+      "company": "Fortuity",
+      "location": "Unknown",
+      "source": "rss:WeWorkRemotely-Support",
+      "link": "https://weworkremotely.com/remote-jobs/fortuity-bilingual-customer-service-representative-english-spanish-remote"
+    },
+    {
+      "score": 0,
+      "role": "Greater Oregon Behavioral Health, Inc: Brokerage Intake Specialist (call taker, remote)",
+      "company": "Greater Oregon Behavioral Health, Inc",
+      "location": "Unknown",
+      "source": "rss:WeWorkRemotely-Support",
+      "link": "https://weworkremotely.com/remote-jobs/greater-oregon-behavioral-health-inc-brokerage-intake-specialist-call-taker-remote"
+    },
+    {
+      "score": 0,
+      "role": "Core Engineer — Ericsson CS/PS Core | Fircroft (recruiter)",
+      "company": "Unknown",
+      "location": "Unknown",
+      "source": "telegram:telecomcareers",
+      "link": "https://t.me/telecomcareers/3704"
+    },
+    {
+      "score": 0,
+      "role": "Application Support Engineer - On Site - KSA - Octopus by RTG",
+      "company": "Robusta Technology Group",
+      "location": "Riyadh, Riyadh Province, SA",
+      "source": "talent:sa",
+      "link": "https://sa.talent.com/view?id=650615474604091094"
+    }
+  ],
+  "errors": [
+    "Gemini failed on every batch: every model in the chain failed -> gemini-3.5-flash: HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \""
+  ]
+}
