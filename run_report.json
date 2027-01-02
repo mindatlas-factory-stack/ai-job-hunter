@@ -1,0 +1,207 @@
+{
+  "started_at": "2027-01-02T13:06:43+00:00",
+  "finished_at": "2027-01-02T13:10:11+00:00",
+  "duration_s": 208.1,
+  "status": "degraded",
+  "scraped": 1626,
+  "too_old": 750,
+  "duplicates": 558,
+  "prefilter_dropped": 70,
+  "prefilter_disqualified": 14,
+  "over_cap": 114,
+  "evaluated": 120,
+  "evaluation_failures": 120,
+  "matched": 0,
+  "alerts_sent": 0,
+  "alerts_failed": 0,
+  "alerts_skipped": 0,
+  "gemini_calls": 45,
+  "gemini_tokens": 0,
+  "sources": [
+    {
+      "name": "talent",
+      "ok": true,
+      "count": 717,
+      "seconds": 48.7,
+      "error": "",
+      "sample": {
+        "title": "VoIP & Contact Center Lead — FX/Forex, Dubai Relocation",
+        "company": "TopTalent Recruitment - Careers",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "rss",
+      "ok": true,
+      "count": 407,
+      "seconds": 2.7,
+      "error": "",
+      "sample": {
+        "title": "Intermedia: DevOps Engineer - AWS",
+        "company": "Intermedia",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "search_proxy",
+      "ok": true,
+      "count": 220,
+      "seconds": 24.2,
+      "error": "",
+      "sample": {
+        "title": "VoIP Technical Support job at Commercial for Unified Communications in New Cairo, Cairo",
+        "company": "",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "telegram",
+      "ok": true,
+      "count": 181,
+      "seconds": 18.5,
+      "error": "",
+      "sample": {
+        "title": "Light Current Systems Implementation Engineer | GST (Go Soft Tech)",
+        "company": "",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "job_apis",
+      "ok": true,
+      "count": 70,
+      "seconds": 1.6,
+      "error": "",
+      "sample": {
+        "title": "Intake Coordinator (Call Center Representative)",
+        "company": "LifeStance Health",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "linkedin",
+      "ok": true,
+      "count": 30,
+      "seconds": 26.9,
+      "error": "",
+      "sample": {
+        "title": "AI Voice Agent & Telephony Consultant",
+        "company": "PurpleBox Storage",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "telegram_user",
+      "ok": true,
+      "count": 1,
+      "seconds": 5.0,
+      "error": "",
+      "sample": {
+        "title": "هام وعاجل",
+        "company": "",
+        "relevant": "yes"
+      }
+    },
+    {
+      "name": "facebook",
+      "ok": true,
+      "count": 0,
+      "seconds": 8.7,
+      "error": "",
+      "sample": {}
+    },
+    {
+      "name": "tanqeeb",
+      "ok": true,
+      "count": 0,
+      "seconds": 16.4,
+      "error": "",
+      "sample": {}
+    }
+  ],
+  "top_matches": [
+    {
+      "score": 0,
+      "role": "Cisco Unified Communications & VoIP Engineer",
+      "company": "Intertec Softwares",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "source": "talent:ae",
+      "link": "https://ae.talent.com/view?id=653021193326503638"
+    },
+    {
+      "score": 0,
+      "role": "Call Center Telephony & Dialer Systems Engineer",
+      "company": "Yubi Group",
+      "location": "Dubai, Dubai Emirate, United Arab Emirates",
+      "source": "talent:ae",
+      "link": "https://ae.talent.com/view?id=653021196503099094"
+    },
+    {
+      "score": 0,
+      "role": "InfoCision Management Corporation: Work at Home Call Center Representative (Alabama Only)",
+      "company": "InfoCision Management Corporation",
+      "location": "Unknown",
+      "source": "rss:WeWorkRemotely-Support",
+      "link": "https://weworkremotely.com/remote-jobs/infocision-management-corporation-work-at-home-call-center-representative-alabama-only"
+    },
+    {
+      "score": 0,
+      "role": "Light Current Systems Implementation Engineer | GST (Go Soft Tech)",
+      "company": "Unknown",
+      "location": "Unknown",
+      "source": "telegram:telecomcareers",
+      "link": "https://t.me/telecomcareers/3743"
+    },
+    {
+      "score": 0,
+      "role": "Intake Coordinator (Call Center Representative)",
+      "company": "LifeStance Health",
+      "location": "United States",
+      "source": "api:himalayas",
+      "link": "https://himalayas.app/companies/lifestance-health/jobs/intake-coordinator-call-center-representative-6230019796"
+    },
+    {
+      "score": 0,
+      "role": "Fortuity: Bilingual Customer Service Representative – English/Spanish (Remote)",
+      "company": "Fortuity",
+      "location": "Unknown",
+      "source": "rss:WeWorkRemotely-Support",
+      "link": "https://weworkremotely.com/remote-jobs/fortuity-bilingual-customer-service-representative-english-spanish-remote"
+    },
+    {
+      "score": 0,
+      "role": "Remote AI & Cloud Telephony Systems Engineer",
+      "company": "Clusterlab",
+      "location": "Dubai, Dubai Emirate, United Arab Emirates",
+      "source": "talent:ae",
+      "link": "https://ae.talent.com/view?id=653021236352263894"
+    },
+    {
+      "score": 0,
+      "role": "Telecom Voice Infrastructure Lead — SIP & E1 Systems",
+      "company": "ClearGrid",
+      "location": "Dubai, Dubai Emirate, United Arab Emirates",
+      "source": "talent:ae",
+      "link": "https://ae.talent.com/view?id=653021205713004246"
+    },
+    {
+      "score": 0,
+      "role": "Customer Experience & Contact Center Operations Lead",
+      "company": "Dubai Holding",
+      "location": "United Arab Emirates",
+      "source": "talent:ae",
+      "link": "https://ae.talent.com/view?id=651759872682370774"
+    },
+    {
+      "score": 0,
+      "role": "Greater Oregon Behavioral Health, Inc: Brokerage Intake Specialist (call taker, remote)",
+      "company": "Greater Oregon Behavioral Health, Inc",
+      "location": "Unknown",
+      "source": "rss:WeWorkRemotely-Support",
+      "link": "https://weworkremotely.com/remote-jobs/greater-oregon-behavioral-health-inc-brokerage-intake-specialist-call-taker-remote"
+    }
+  ],
+  "errors": [
+    "Gemini failed on every batch: every model in the chain failed -> gemini-3.5-flash: HTTP 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"API key not valid. Please pass a valid API key.\",\n    \"status\": \"INVALID_ARGUMENT\",\n    \""
+  ]
+}
